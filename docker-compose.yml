@@ -1,0 +1,5 @@
+# Local Redis for the Guard's idempotency keys. On Huawei Cloud use DCS for Redis and set REDIS_URL.
+services:
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
