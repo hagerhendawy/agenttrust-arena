@@ -1,0 +1,6 @@
+# Core pipeline (mock agent, verifier, guard, report) needs NO third-party packages.
+mcp>=1.2,<2          # MCP server (mcp 2.x renamed FastMCP -> MCPServer; pinned on purpose)
+redis>=5             # Guard idempotency store on Huawei Cloud DCS for Redis (optional locally)
+openai>=1.40         # only for --agent llm (any OpenAI-compatible endpoint)
+pytest>=8
+fakeredis>=2.20      # tests for RedisStore
